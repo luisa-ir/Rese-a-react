@@ -1,0 +1,33 @@
+/* src/App.css - SOLO estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app-contenedor {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido-principal {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.zona-central {
+  flex: 1;
+}
+
+/* Adaptable a celulares */
+@media (max-width: 768px) {
+  .contenido-principal {
+    flex-direction: column;
+  }
+}
